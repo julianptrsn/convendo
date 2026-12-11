@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convendo – Paid Social &amp; ChatGPT Ads für E-Commerce</title>
+<meta name="description" content="Convendo steuert Paid Social und ChatGPT Ads für E-Commerce-Marken – gemessen an dem Umsatz, der wirklich im Unternehmen ankommt.">
+<meta name="theme-color" content="#163A42">
+<meta property="og:title" content="Convendo – Paid Social &amp; ChatGPT Ads für E-Commerce">
+<meta property="og:description" content="Umsatz, der wirklich ankommt. Meta, Instagram, TikTok und ChatGPT Ads als ein System.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://convendo.de/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/red-hat-text-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Schriften lokal (SIL Open Font License, siehe fonts/) */
+@font-face{font-family:'Red Hat Display';font-style:normal;font-display:swap;font-weight:300 900;src:url(fonts/red-hat-display-latin-ext-wght-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Red Hat Display';font-style:normal;font-display:swap;font-weight:300 900;src:url(fonts/red-hat-display-latin-wght-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Red Hat Text';font-style:normal;font-display:swap;font-weight:300 700;src:url(fonts/red-hat-text-latin-ext-wght-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Red Hat Text';font-style:normal;font-display:swap;font-weight:300 700;src:url(fonts/red-hat-text-latin-wght-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0}
+section[id]{scroll-margin-top:16px}
+a{color:inherit;text-decoration:none}a:hover{opacity:0.8}
+:focus-visible{outline:2px solid #A27B5C;outline-offset:3px}
+img{max-width:100%}
+
+/* Popups Impressum & Datenschutz */
+dialog.legal{width:min(760px,calc(100vw - 32px));max-height:min(86vh,900px);padding:0;border:none;border-radius:28px;background:#FFFFFF;color:#3F4D52;font-family:'Red Hat Text',Arial,sans-serif;box-shadow:0 24px 64px rgba(22,58,66,0.25);overflow:hidden}
+dialog.legal[open]{display:flex;flex-direction:column}
+dialog.legal:focus,dialog.legal:focus-visible{outline:none}
+dialog.legal::backdrop{background:rgba(22,58,66,0.55)}
+.legal-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 28px 20px 36px;border-bottom:1px solid #CBD5D8}
+.legal-head h2{margin:0;font-family:'Red Hat Display',Arial,sans-serif;font-weight:500;font-size:32px;letter-spacing:-0.035em;color:#163A42}
+.legal-close{flex:none;width:44px;height:44px;border-radius:22px;border:none;background:#EEF1F2;color:#163A42;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.legal-close:hover{background:#CBD5D8}
+.legal-body{overflow-y:auto;padding:8px 36px 36px;font-size:16px;line-height:1.65}
+.legal-body h3{margin:28px 0 8px;font-family:'Red Hat Display',Arial,sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em;color:#163A42}
+.legal-body p{margin:0 0 12px}
+.legal-body a{color:#7A5A40;text-decoration:underline}
+@media (max-width:600px){.legal-head{padding:20px 18px 16px 24px}.legal-head h2{font-size:26px}.legal-body{padding:4px 24px 28px;font-size:15px}}
+</style>
+</head>
+<body>
+<div style="background: #EEF1F2; color: #163A42; font-family: 'Red Hat Text', Arial, sans-serif; min-height: 100vh">
+
+  <!-- Navigation -->
+  <header style="padding: 20px 24px; position: relative">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; background: #FFFFFF; border-radius: 32px; padding: 10px 10px 10px 24px; box-shadow: 0 1px 2px rgba(22,58,66,0.06), 0 8px 24px rgba(22,58,66,0.06)">
+      <a href="#top" style="display: flex; align-items: center; gap: 10px">
+        <svg viewBox="0 0 100 100" width="32" height="32" role="img" aria-label="Convendo">
+          <path d="M71.21 28.79 A30 30 0 1 0 71.21 71.21" fill="none" stroke="#163A42" stroke-width="16" stroke-linecap="round"></path>
+          <circle cx="50" cy="50" r="10" fill="#A27B5C"></circle>
+        </svg>
+        <span style="font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 22px; letter-spacing: -0.05em">convendo</span>
+      </a>
+      <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#chatgpt">ChatGPT Ads</a>
+        <a href="#vorgehen">Vorgehen</a>
+        <a href="#reporting">Reporting</a>
+        <a href="#pakete">Pakete</a>
+        <a href="#kontakt" style="background: #163A42; color: #EEF1F2; padding: 12px 20px; border-radius: 999px; font-weight: 500">Erstgespräch buchen</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" style="padding: 24px 24px 96px">
+    <div style="max-width: 1200px; margin: 0 auto; padding: clamp(24px, 5vw, 64px) 0 56px; display: flex; flex-direction: column; gap: 32px">
+      <h1 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(42px, 6.4vw, 92px); line-height: 1.02; letter-spacing: -0.035em">Paid Social &amp; ChatGPT Ads für E‑Commerce.<br><span style="color: #A27B5C">Umsatz, der wirklich ankommt.</span></h1>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 560px; color: #3F4D52">Strategie, Creatives und täglicher Betrieb. Meta, Instagram, TikTok und ChatGPT Ads als ein System, abgestimmt auf Ihre Google-Aktivitäten.</p>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+        <a href="#kontakt" style="background: #163A42; color: #EEF1F2; padding: 16px 26px; border-radius: 999px; font-weight: 500; font-size: 16px">Erstgespräch buchen →</a>
+        <a href="#pilot" style="font-weight: 500; font-size: 16px; border-bottom: 1px solid #163A42; padding-bottom: 2px">Oder mit dem ChatGPT-Ads-Pilot starten</a>
+      </div>
+    </div>
+    <div style="overflow-x: auto; padding-bottom: 8px">
+    <div style="display: flex; gap: 16px; width: max-content; margin: 0 auto">
+      <!-- Instagram Story -->
+      <div style="flex: none; width: 280px; height: 460px; border-radius: 28px; position: relative; overflow: hidden; background: #CBD5D8">
+        <img src="images/anzeige-instagram-story.jpg" alt="Beispiel-Anzeige: Modekampagne am Hafen" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+        <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%)"></div>
+        <div style="position: absolute; left: 14px; right: 14px; top: 12px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF">
+          <div style="display: flex; gap: 4px"><div style="flex: 1; height: 3px; border-radius: 2px; background: #FFFFFF"></div><div style="flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,0.4)"></div><div style="flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,0.4)"></div></div>
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600"><div style="width: 26px; height: 26px; border-radius: 13px; background: #F2EEE6; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">M</div>mareel.studio <span style="font-weight: 400; opacity: 0.85">· Gesponsert</span></div>
+        </div>
+        <div style="position: absolute; left: 18px; right: 18px; bottom: 16px; display: flex; flex-direction: column; gap: 14px; color: #FFFFFF">
+          <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.05; letter-spacing: -0.02em">Die Herbst­kollektion ist da.</div>
+          <div style="align-self: center; background: #FFFFFF; color: #1A1A1A; font-size: 13px; font-weight: 600; padding: 10px 20px; border-radius: 999px">Jetzt entdecken</div>
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.85">Instagram · Story</div>
+        </div>
+      </div>
+      <!-- TikTok -->
+      <div style="flex: none; width: 280px; height: 460px; border-radius: 28px; position: relative; overflow: hidden; background: #163A42">
+        <img src="images/anzeige-tiktok.jpg" alt="Beispiel-Anzeige: UGC-Video zu einem Serum" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+        <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.7) 100%)"></div>
+        <div style="position: absolute; left: 14px; top: 14px; font-family: 'Red Hat Text', Arial, sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #FFFFFF; opacity: 0.9">TikTok · In-Feed</div>
+        <div style="position: absolute; right: 12px; bottom: 120px; display: flex; flex-direction: column; gap: 14px; align-items: center">
+          <div style="width: 34px; height: 34px; border-radius: 17px; background: #F2EEE6; border: 2px solid #FFFFFF"></div>
+          <div style="width: 28px; height: 28px; border-radius: 14px; background: rgba(255,255,255,0.35)"></div>
+          <div style="width: 28px; height: 28px; border-radius: 14px; background: rgba(255,255,255,0.35)"></div>
+          <div style="width: 28px; height: 28px; border-radius: 14px; background: rgba(255,255,255,0.35)"></div>
+        </div>
+        <div style="position: absolute; left: 14px; right: 60px; bottom: 16px; display: flex; flex-direction: column; gap: 8px; color: #FFFFFF">
+          <div style="font-size: 13px; font-weight: 600">@lumea.skin <span style="font-weight: 400; opacity: 0.85">· Werbung</span></div>
+          <div style="font-size: 14px; line-height: 1.35">30 Tage mit dem Vitamin-C-Serum. Mein ehrliches Fazit …</div>
+          <div style="align-self: flex-start; background: #D4B497; color: #163A42; font-size: 12px; font-weight: 600; padding: 8px 14px; border-radius: 4px">Jetzt shoppen</div>
+        </div>
+      </div>
+      <!-- Facebook Feed -->
+      <div style="flex: none; width: 300px; height: 460px; border-radius: 28px; background: #FFFFFF; color: #1C1E21; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden">
+        <div style="padding: 14px 14px 10px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; align-items: center; gap: 8px"><div style="width: 32px; height: 32px; border-radius: 16px; background: #E9DCCB; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #6B4F36">O</div><div style="display: flex; flex-direction: column"><div style="font-size: 13px; font-weight: 600">Ofenlicht Living</div><div style="font-size: 11px; color: #65676B">Gesponsert</div></div></div>
+          <div style="font-size: 13px; line-height: 1.45">Warmes Licht für lange Abende. Handgemachte Keramik, jedes Stück ein Unikat. Jetzt mit kostenlosem Versand.</div>
+        </div>
+        <img src="images/anzeige-facebook.jpg" alt="Beispiel-Anzeige: Keramik-Tischleuchte im Wohnzimmer" style="width: 100%; flex-grow: 1; min-height: 0; object-fit: cover; display: block">
+        <div style="background: #F0F2F5; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px">
+          <div style="display: flex; flex-direction: column; min-width: 0"><div style="font-size: 11px; color: #65676B">OFENLICHT.DE</div><div style="font-size: 13px; font-weight: 600">Tischleuchte „Glut“</div></div>
+          <div style="flex: none; background: #E4E6EB; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 6px">Jetzt kaufen</div>
+        </div>
+        <div style="padding: 8px 14px 12px; font-family: 'Red Hat Text', Arial, sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #65676B">Facebook · Feed</div>
+      </div>
+      <!-- ChatGPT -->
+      <div style="flex: none; width: 300px; height: 460px; border-radius: 28px; background: #FFFFFF; color: #1A1A1A; padding: 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div style="align-self: flex-end; max-width: 220px; background: #F1F1F1; padding: 10px 14px; border-radius: 16px; font-size: 13px; line-height: 1.4">Welche Trailrunning-Schuhe sind gut für Einsteiger?</div>
+          <div style="font-size: 12.5px; line-height: 1.5; color: #333333">Für den Einstieg lohnen sich Modelle mit guter Dämpfung, griffiger Sohle und stabilem Halt. Achte außerdem auf …</div>
+          <div style="display: flex; flex-direction: column; gap: 6px"><div style="height: 7px; width: 90%; background: #EDEDED; border-radius: 4px"></div><div style="height: 7px; width: 70%; background: #EDEDED; border-radius: 4px"></div></div>
+        </div>
+        <div style="border: 1px solid #E5E5E5; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+          <div style="font-size: 10px; font-weight: 600; color: #6E6E6E">Gesponsert</div>
+          <div style="display: flex; gap: 12px; align-items: center">
+            <img src="images/produkt-trailschuh.jpg" alt="Beispiel-Produkt: Trailrunning-Schuh" style="width: 72px; height: 72px; border-radius: 10px; object-fit: cover; flex: none">
+            <div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><div style="font-size: 13px; font-weight: 600">Grato Trail One</div><div style="font-size: 12px; line-height: 1.35; color: #555555">Leichter Trailschuh mit griffiger Sohle</div><div style="font-size: 12px; font-weight: 600; color: #7A5A40">Jetzt vergleichen →</div></div>
+          </div>
+        </div>
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #6E6E6E">ChatGPT · Gesponsert</div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Ausgangslage -->
+  <section style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Ausgangslage</div>
+        <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Die Customer Journey hat einen neuen Ort dazubekommen.</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #56656A">01 · Im Feed</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">Entdecken</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F4D52">Meta, Instagram und TikTok wecken Bedarf, bevor jemand sucht. Hier entsteht Nachfrage.</p>
+        </div>
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #56656A">02 · In der Suche</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">Vergleichen</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F4D52">Google bleibt für viele Käufe der zentrale Ort der Recherche. Unsere Kampagnen greifen in Ihre Suchaktivitäten, statt sie zu ersetzen.</p>
+        </div>
+        <div style="background: #163A42; color: #EEF1F2; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #B9CDD0">03 · Im KI-Chat</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">Entscheiden</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #B9CDD0">Immer mehr Menschen lassen sich direkt in ChatGPT beraten. Hier kommt ein neuer Entscheidungsort dazu.</p>
+        </div>
+      </div>
+      <p style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.35; letter-spacing: -0.02em; max-width: 880px">Unser Fokus: <span style="color: #7A5A40">Nachfrage erzeugen und Kunden dort abholen, wo sie kaufbereit sind. Auf Meta und TikTok und zusätzlich in ChatGPT, wo sich immer mehr Menschen entscheiden.</span></p>
+    </div>
+  </section>
+
+  <!-- Leistungen -->
+  <section id="leistungen" style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Leistungen</div>
+          <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Jede Plattform, eigene Zielgruppe.</h2>
+        </div>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F4D52; max-width: 460px">Auf jeder Plattform sind andere Menschen in einer anderen Stimmung unterwegs. Deshalb bekommt jeder Kanal eigene Creatives, eigene Botschaften und eine klare Rolle im Funnel.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px">
+
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Inspiration &amp; Begehrlichkeit</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">Instagram</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3F4D52">Die reichweitenstärkste Social-Plattform in Deutschland. Hier wird gestöbert, gespeichert und geteilt, und Marken werden begehrenswert.</p>
+          <div style="display: flex; flex-direction: column; border-top: 1px solid #CBD5D8">
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Zielgruppe</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Breit, mit Schwerpunkt bei jüngeren Erwachsenen, lifestyle- und designaffin.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Ansprache</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Ästhetisch und markenstark: hochwertige Visuals, Reels, Stories und Creator-Content.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Formate</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Reels · Stories · Karussell · Shopping-Ads</div></div>
+          </div>
+          <div style="display: flex; align-items: baseline; gap: 14px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 40px; font-weight: 500; letter-spacing: -0.03em; white-space: nowrap; flex: none; color: #A27B5C">40 %</div><div style="font-size: 14px; color: #3F4D52">der Deutschen ab 14 nutzen Instagram jede Woche¹</div></div>
+        </div>
+
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Kaufkraft &amp; Vertrauen</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">Facebook</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3F4D52">Ein älteres, kaufkräftiges Publikum, das bewusst vergleicht. Weniger Trend, mehr Entscheidung.</p>
+          <div style="display: flex; flex-direction: column; border-top: 1px solid #CBD5D8">
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Zielgruppe</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Vor allem Menschen ab Mitte 30, oft mit höherem Budget pro Kauf.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Ansprache</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Klarer Nutzen statt Hype: Argumente, Bewertungen und Angebote. Auch längere Texte funktionieren.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Formate</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Feed · Video · Dynamic Ads · Retargeting</div></div>
+          </div>
+          <div style="display: flex; align-items: baseline; gap: 14px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 40px; font-weight: 500; letter-spacing: -0.03em; white-space: nowrap; flex: none; color: #A27B5C">31 %</div><div style="font-size: 14px; color: #3F4D52">der Deutschen ab 14 nutzen Facebook jede Woche¹</div></div>
+        </div>
+
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Entdeckung &amp; Reichweite</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">TikTok</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3F4D52">Der Ort, an dem Produkte viral gehen und neue Zielgruppen entstehen, oft bevor jemand gezielt sucht.</p>
+          <div style="display: flex; flex-direction: column; border-top: 1px solid #CBD5D8">
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Zielgruppe</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Jung und schnell, aber stark wachsend auch bei den über 30-Jährigen.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Ansprache</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">Nativ statt Hochglanz: Hook in den ersten Sekunden, Sound, Creator und UGC. Klassische Werbung wird weggewischt.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #CBD5D8"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Formate</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52">In-Feed-Videos · Spark Ads · UGC</div></div>
+          </div>
+          <div style="display: flex; align-items: baseline; gap: 14px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 40px; font-weight: 500; letter-spacing: -0.03em; white-space: nowrap; flex: none; color: #A27B5C">20 Mio.+</div><div style="font-size: 14px; color: #3F4D52">Menschen in Deutschland nutzen TikTok jeden Monat⁴</div></div>
+        </div>
+
+        <div style="background: #163A42; color: #EEF1F2; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497; font-weight: 500">Beratung &amp; Entscheidung · Neu</div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 34px; letter-spacing: -0.03em">ChatGPT</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B9CDD0">Hier fragen Menschen konkret nach Produkten und Empfehlungen, oft kurz bevor sie kaufen.</p>
+          <div style="display: flex; flex-direction: column; border-top: 1px solid #2E5A64">
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #2E5A64"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Zielgruppe</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Informiert und technikaffin, mit überdurchschnittlichem Haushaltseinkommen².</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #2E5A64"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Ansprache</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Sachlich und hilfreich: die passende Antwort auf eine konkrete Frage, kein Werbeslogan.</div></div>
+            <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #2E5A64"><div style="width: 96px; flex: none; font-size: 13px; font-weight: 600">Formate</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Gesponserte Karte unter der Antwort · Context Hints</div></div>
+          </div>
+          <div style="display: flex; align-items: baseline; gap: 14px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 40px; font-weight: 500; letter-spacing: -0.03em; white-space: nowrap; flex: none; color: #D4B497">70 %</div><div style="font-size: 14px; color: #B9CDD0">der Konsumenten haben KI schon für Produkt- oder Preisrecherche genutzt³</div></div>
+        </div>
+      </div>
+
+      <div style="background: #FFFFFF; border-radius: 28px; padding: 28px 32px; display: flex; flex-direction: column; gap: 18px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Für jeden Kanal inklusive</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 24px; font-size: 16px; font-weight: 500">
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>Ad-Konzepte und Hooks</div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>KI-gestützte Bild- und Videoproduktion</div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>Tracking und Datenqualität</div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>Reporting in Klartext</div>
+        </div>
+      </div>
+      <p style="margin: -16px 0 0; font-size: 13px; line-height: 1.6; color: #56656A">¹ ARD/ZDF-Medienstudie 2025, wöchentliche Nutzung ab 14 Jahren · ² YouGov 2025 · ³ EY-Parthenon, Konsumentenbefragung Deutschland 2026 · ⁴ TikTok, monatlich aktive Nutzer in Deutschland</p>
+    </div>
+  </section>
+
+  <!-- ChatGPT Ads -->
+  <section id="chatgpt" style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; background: #163A42; color: #EEF1F2; border-radius: 28px; padding: clamp(28px, 5vw, 64px); display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497; font-weight: 500">Neu seit August 2026</div>
+        <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">ChatGPT Ads sind in Deutschland live.</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px">
+        <div style="border-top: 2px solid #D4B497; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">24.08.</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Start in Deutschland und 30 weiteren europäischen Märkten</div></div>
+        <div style="border-top: 2px solid #2E5A64; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">31.08.</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">OpenAI Ads Manager im Self-Service</div></div>
+        <div style="border-top: 2px solid #2E5A64; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">15 €</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Mindest-Tagesbudget pro Kampagne</div></div>
+        <div style="border-top: 2px solid #2E5A64; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">900 Mio.</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">wöchentliche ChatGPT-Nutzer weltweit, laut OpenAI</div></div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+        <div style="flex: 1 1 380px; background: #204A53; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+          <div style="align-self: flex-end; max-width: 340px; background: #2E5A64; padding: 14px 20px; border-radius: 18px; font-size: 15px">Welche Laufschuhe eignen sich für Einsteiger?</div>
+          <div style="display: flex; flex-direction: column; gap: 10px"><div style="height: 10px; width: 88%; background: #2E5A64; border-radius: 5px"></div><div style="height: 10px; width: 94%; background: #2E5A64; border-radius: 5px"></div><div style="height: 10px; width: 64%; background: #2E5A64; border-radius: 5px"></div></div>
+          <div style="background: #FFFFFF; color: #163A42; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+            <div style="align-self: flex-start; font-size: 12px; font-weight: 500; background: #EEF1F2; padding: 3px 10px; border-radius: 999px">Gesponsert</div>
+            <div style="font-size: 16px; font-weight: 600">[Marke] · Laufschuhe für Einsteiger</div>
+            <div style="font-size: 15px; color: #7A5A40">Jetzt vergleichen →</div>
+          </div>
+        </div>
+        <div style="flex: 1 1 380px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px">
+          <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 600; font-size: 18px">Kontext statt Keywords</div><div style="font-size: 15px; line-height: 1.55; color: #B9CDD0">Ausspielung über Context Hints passend zum Gesprächsthema.</div></div>
+          <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 600; font-size: 18px">Klar getrennt</div><div style="font-size: 15px; line-height: 1.55; color: #B9CDD0">Als „Gesponsert“ markiert, unter der Antwort. Die Antwort bleibt unbeeinflusst.</div></div>
+          <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 600; font-size: 18px">Bekannte Performance-Logik</div><div style="font-size: 15px; line-height: 1.55; color: #B9CDD0">Abrechnung per CPC oder CPM, Messung über Pixel und Conversions API.</div></div>
+          <div style="display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 600; font-size: 18px">EU-Besonderheit</div><div style="font-size: 15px; line-height: 1.55; color: #B9CDD0">In der EU vorerst kontextbasiert statt personalisiert.</div></div>
+        </div>
+      </div>
+      <div style="font-size: 13px; color: #B9CDD0">Quellen: OpenAI (Aug. 2026), OpenAI Ads Manager · Stand Okt. 2026</div>
+    </div>
+  </section>
+
+  <!-- Warum -->
+  <section style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Warum Convendo</div>
+        <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Was Sie von uns erwarten können.</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px">
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">01</div><h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Kanäle im Zusammenhang</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4D52">Wir verstehen, wie Kanäle aufeinander wirken, und arbeiten eng mit Ihrem Google-Ads-Team oder Ihrer Agentur zusammen.</p></div>
+        <div style="background: #163A42; color: #EEF1F2; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497; font-weight: 500">02</div><h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Umsatz, der wirklich ankommt</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #B9CDD0">Wir lesen BWAs und verstehen Attribution. Gemessen wird am Ergebnis in Ihren Zahlen, nicht am ROAS im Werbekonto.</p></div>
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">03</div><h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Früh im neuen Kanal</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4D52">ChatGPT Ads testen, bevor Ihr Wettbewerb den Kanal kennt.</p></div>
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">04</div><h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Volle Transparenz</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4D52">Werbekonten und Daten gehören Ihnen. Reporting in Klartext.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vorgehen -->
+  <section id="vorgehen" style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; background: #163A42; color: #EEF1F2; border-radius: 28px; padding: clamp(28px, 5vw, 56px); display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497; font-weight: 500">Vorgehen</div>
+          <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Vom Audit zum<br>skalierten Setup.</h2>
+        </div>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #B9CDD0; max-width: 400px">In vier klaren Phasen von der Bestandsaufnahme zu Kampagnen, die profitabel wachsen. Nach jeder Phase wissen Sie genau, wo Sie stehen.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+
+        <div style="background: #204A53; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; border-top: 4px solid #D4B497">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 48px; font-weight: 500; line-height: 1; letter-spacing: -0.04em; color: #D4B497">01</div>
+            <div style="font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px; background: #D4B497; color: #163A42">Woche 1</div>
+          </div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 28px; letter-spacing: -0.03em">Audit</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #B9CDD0; flex-grow: 1">Wir prüfen Werbekonten, Tracking und Creatives. Klare Prioritäten statt langer Folien.</p>
+          <div style="border-top: 1px solid #2E5A64; padding-top: 14px; font-size: 14px; line-height: 1.45"><span style="color: #D4B497; font-weight: 600">Ergebnis:</span> Audit mit konkreten Maßnahmen</div>
+        </div>
+
+        <div style="background: #204A53; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; border-top: 4px solid #D4B497">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 48px; font-weight: 500; line-height: 1; letter-spacing: -0.04em; color: #D4B497">02</div>
+            <div style="font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px; box-shadow: inset 0 0 0 1px #2E5A64">Woche 2</div>
+          </div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 28px; letter-spacing: -0.03em">Setup</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #B9CDD0; flex-grow: 1">Kampagnenstruktur, sauberes Tracking und die ersten Creatives für Meta, TikTok und ChatGPT.</p>
+          <div style="border-top: 1px solid #2E5A64; padding-top: 14px; font-size: 14px; line-height: 1.45"><span style="color: #D4B497; font-weight: 600">Ergebnis:</span> Kampagnen sind live</div>
+        </div>
+
+        <div style="background: #204A53; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; border-top: 4px solid #D4B497">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 48px; font-weight: 500; line-height: 1; letter-spacing: -0.04em; color: #D4B497">03</div>
+            <div style="font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px; box-shadow: inset 0 0 0 1px #2E5A64">Woche 3–8</div>
+          </div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 28px; letter-spacing: -0.03em">Testen</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #B9CDD0; flex-grow: 1">Strukturierte Tests zu Zielgruppen, Botschaften und Context Hints, mit wöchentlichen Learnings.</p>
+          <div style="border-top: 1px solid #2E5A64; padding-top: 14px; font-size: 14px; line-height: 1.45"><span style="color: #D4B497; font-weight: 600">Ergebnis:</span> Klare Gewinner je Kanal</div>
+        </div>
+
+        <div style="background: #D4B497; color: #163A42; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; border-top: 4px solid #163A42">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 48px; font-weight: 500; line-height: 1; letter-spacing: -0.04em">04</div>
+            <div style="font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px; background: #163A42; color: #EEF1F2">Ab Monat 3</div>
+          </div>
+          <h3 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 28px; letter-spacing: -0.03em">Skalieren</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; flex-grow: 1">Budget gezielt dorthin verschieben, wo Umsatz und Marge stimmen.</p>
+          <div style="border-top: 1px solid #163A42; padding-top: 14px; font-size: 14px; line-height: 1.45"><span style="font-weight: 600">Ergebnis:</span> Profitables Wachstum</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reporting -->
+  <section id="reporting" style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+      <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 24px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Reporting</div>
+        <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Zahlen, die Sie verstehen.</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F4D52">Kein Export aus dem Werbekonto, sondern ein Bericht, der zeigt, was im Unternehmen ankommt. Wir gleichen die Plattformdaten mit Ihrem Shop ab und sagen klar, was als Nächstes passiert.</p>
+        <div style="display: flex; flex-direction: column; border-top: 1px solid #CBD5D8">
+          <div style="display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid #CBD5D8"><div style="flex: none; width: 28px; height: 28px; border-radius: 14px; background: #D4B497; color: #163A42; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">1</div><div><div style="font-weight: 600; font-size: 17px">Umsatz statt Klicks</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52; margin-top: 2px">Umsatz, Deckungsbeitrag, MER und Neukunden statt Reichweite und Likes.</div></div></div>
+          <div style="display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid #CBD5D8"><div style="flex: none; width: 28px; height: 28px; border-radius: 14px; background: #D4B497; color: #163A42; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">2</div><div><div style="font-weight: 600; font-size: 17px">Abgeglichen mit Ihrem Shop</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52; margin-top: 2px">Plattformen rechnen sich gern schön. Wir prüfen gegen die echten Bestellungen.</div></div></div>
+          <div style="display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid #CBD5D8"><div style="flex: none; width: 28px; height: 28px; border-radius: 14px; background: #D4B497; color: #163A42; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">3</div><div><div style="font-weight: 600; font-size: 17px">Learnings und nächste Schritte</div><div style="font-size: 15px; line-height: 1.5; color: #3F4D52; margin-top: 2px">Jeder Bericht endet mit Klartext: was funktioniert, was wir ändern, wohin das Budget geht.</div></div></div>
+        </div>
+      </div>
+
+      <div style="flex: 1.3 1 480px; min-width: 0; background: #FFFFFF; border-radius: 28px; padding: 28px; box-shadow: 0 1px 2px rgba(22,58,66,0.06), 0 24px 48px rgba(22,58,66,0.10); display: flex; flex-direction: column; gap: 20px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <svg viewBox="0 0 100 100" width="22" height="22" aria-hidden="true"><path d="M71.21 28.79 A30 30 0 1 0 71.21 71.21" fill="none" stroke="#163A42" stroke-width="16" stroke-linecap="round"></path><circle cx="50" cy="50" r="10" fill="#A27B5C"></circle></svg>
+            <div style="font-weight: 600; font-size: 15px">Performance-Report · [Kunde]</div>
+          </div>
+          <div style="font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #EEF1F2">[Monat] 2026</div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px">
+          <div style="background: #EEF1F2; border-radius: 14px; padding: 14px"><div style="font-size: 12px; color: #56656A">Umsatz</div><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 24px; font-weight: 500; margin-top: 4px">[X] €</div><div style="font-size: 12px; font-weight: 600; color: #7A5A40; margin-top: 2px">▲ [X] %</div></div>
+          <div style="background: #EEF1F2; border-radius: 14px; padding: 14px"><div style="font-size: 12px; color: #56656A">Deckungsbeitrag</div><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 24px; font-weight: 500; margin-top: 4px">[X] €</div><div style="font-size: 12px; font-weight: 600; color: #7A5A40; margin-top: 2px">▲ [X] %</div></div>
+          <div style="background: #EEF1F2; border-radius: 14px; padding: 14px"><div style="font-size: 12px; color: #56656A">MER</div><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 24px; font-weight: 500; margin-top: 4px">[X,X]</div><div style="font-size: 12px; font-weight: 600; color: #7A5A40; margin-top: 2px">▲ [X,X]</div></div>
+          <div style="background: #EEF1F2; border-radius: 14px; padding: 14px"><div style="font-size: 12px; color: #56656A">Neukunden</div><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 24px; font-weight: 500; margin-top: 4px">[X]</div><div style="font-size: 12px; font-weight: 600; color: #7A5A40; margin-top: 2px">▲ [X] %</div></div>
+        </div>
+        <div style="border: 1px solid #CBD5D8; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+            <div style="font-size: 13px; font-weight: 600">Werbebudget vs. Umsatz</div>
+            <div style="display: flex; gap: 14px; font-size: 12px; color: #56656A"><div style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 3px; border-radius: 2px; background: #A27B5C"></span>Umsatz</div><div style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 3px; border-radius: 2px; background: #163A42"></span>Budget</div></div>
+          </div>
+          <svg viewBox="0 0 400 120" width="100%" height="120" preserveAspectRatio="none" role="img" aria-label="Beispielhafter Verlauf: Umsatz wächst stärker als das Werbebudget">
+            <line x1="0" y1="30" x2="400" y2="30" stroke="#CBD5D8" stroke-width="1"></line>
+            <line x1="0" y1="70" x2="400" y2="70" stroke="#CBD5D8" stroke-width="1"></line>
+            <line x1="0" y1="110" x2="400" y2="110" stroke="#CBD5D8" stroke-width="1"></line>
+            <path d="M0 96 C 60 92, 100 84, 140 78 S 230 58, 270 46 S 350 20, 400 12 L 400 110 L 0 110 Z" fill="#D4B497" opacity="0.35"></path>
+            <path d="M0 96 C 60 92, 100 84, 140 78 S 230 58, 270 46 S 350 20, 400 12" fill="none" stroke="#A27B5C" stroke-width="2.5"></path>
+            <path d="M0 100 C 80 98, 140 94, 200 90 S 320 82, 400 78" fill="none" stroke="#163A42" stroke-width="2" stroke-dasharray="5 4"></path>
+          </svg>
+        </div>
+        <div style="display: flex; flex-direction: column; font-size: 13px">
+          <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 8px; padding: 0 0 8px; color: #56656A; border-bottom: 1px solid #CBD5D8"><div>Kanal</div><div style="text-align: right">Budget</div><div style="text-align: right">Umsatz</div><div style="text-align: right">ROAS</div></div>
+          <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 8px; padding: 9px 0; border-bottom: 1px solid #CBD5D8"><div style="font-weight: 600">Meta</div><div style="text-align: right">[X] €</div><div style="text-align: right">[X] €</div><div style="text-align: right">[X,X]</div></div>
+          <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 8px; padding: 9px 0; border-bottom: 1px solid #CBD5D8"><div style="font-weight: 600">TikTok</div><div style="text-align: right">[X] €</div><div style="text-align: right">[X] €</div><div style="text-align: right">[X,X]</div></div>
+          <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 8px; padding: 9px 0"><div style="font-weight: 600">ChatGPT Ads</div><div style="text-align: right">[X] €</div><div style="text-align: right">[X] €</div><div style="text-align: right">[X,X]</div></div>
+        </div>
+        <div style="background: #163A42; color: #EEF1F2; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 6px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497; font-weight: 500">Nächste Schritte</div>
+          <div style="font-size: 14px; line-height: 1.5; color: #B9CDD0">[Was funktioniert, was wir ändern und wohin das Budget im nächsten Monat geht.]</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pakete -->
+  <section id="pakete" style="padding: 0 24px 112px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">Pakete</div>
+        <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Pakete und Investition.</h2>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 28px; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px">
+        <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A5A40; font-weight: 500">In jedem Paket inklusive</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 16px; font-weight: 500">
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>Fertige Creatives jeden Monat</div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>Reporting in Klartext</div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #A27B5C"></span>Tracking-Check</div>
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #56656A">Einstieg</div>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600">Paid Social Starter</h3>
+          <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">2.000 €</div>
+          <div style="font-size: 15px; color: #3F4D52">pro Monat + 5 % Ad Spend</div>
+          <ul style="margin: 0; padding: 16px 0 0 20px; border-top: 1px solid #CBD5D8; font-size: 15px; line-height: 1.8; color: #3F4D52"><li>Meta- und Instagram-Ads</li><li><b>6 Creatives pro Monat inklusive</b></li><li>Tracking-Check und Setup</li><li><b>Monatliches Reporting</b> und Call</li></ul>
+          <div style="font-size: 14px; font-weight: 600; color: #7A5A40">Werbebudget 5.000–30.000 € pro Monat</div>
+        </div>
+        <div style="background: #163A42; color: #EEF1F2; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497">Empfohlen</div>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600">Paid Social + AI Ads</h3>
+          <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">3.500 €</div>
+          <div style="font-size: 15px; color: #B9CDD0">pro Monat + 5 % Ad Spend</div>
+          <ul style="margin: 0; padding: 16px 0 0 20px; border-top: 1px solid #2E5A64; font-size: 15px; line-height: 1.8; color: #B9CDD0"><li>Meta, TikTok und ChatGPT Ads</li><li><b style="color: #EEF1F2">12 Creatives pro Monat inklusive</b></li><li><b style="color: #EEF1F2">Reporting alle zwei Wochen</b></li><li>Call alle zwei Wochen und direkter Slack-Kanal</li></ul>
+          <div style="font-size: 14px; font-weight: 600; color: #D4B497">Ad Spend 30.000–100.000 €</div>
+        </div>
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #56656A">Skalierung</div>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600">Scale</h3>
+          <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">6.000 €</div>
+          <div style="font-size: 15px; color: #3F4D52">pro Monat + 5 % Ad Spend</div>
+          <ul style="margin: 0; padding: 16px 0 0 20px; border-top: 1px solid #CBD5D8; font-size: 15px; line-height: 1.8; color: #3F4D52"><li>Paid Social, ChatGPT Ads und GEO-Analyse</li><li><b>20 Creatives pro Monat inklusive, auch Video</b></li><li><b>Wöchentliches Reporting</b></li><li>Wöchentlicher Call und direkter Slack-Kanal</li></ul>
+          <div style="font-size: 14px; font-weight: 600; color: #7A5A40">Ad Spend ab 100.000 €</div>
+        </div>
+      </div>
+      <div id="pilot" style="margin-top: -24px; background: #D4B497; color: #163A42; border-radius: 28px; padding: 36px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: stretch">
+        <div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">Einstieg · Nur ChatGPT Ads</div>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600">ChatGPT-Ads-Pilot</h3>
+          <div style="font-family: 'Red Hat Display', Arial, sans-serif; font-size: 44px; font-weight: 500; letter-spacing: -0.03em">2.000 €</div>
+          <div style="font-size: 15px">pro Monat + 5 % Ad Spend · 3 Monate</div>
+        </div>
+        <ul style="flex: 2 1 380px; margin: 0; padding: 0 0 0 20px; font-size: 15px; line-height: 1.8; align-self: center"><li><b>Gemessen am Umsatz, nicht an Klicks:</b> Setup inkl. OpenAI Pixel und Conversions API</li><li>3–5 Anzeigenvarianten mit eigenen Context Hints</li><li>Wöchentliche Optimierung und Kurzreport</li><li>Abschlussbericht: skalieren, anpassen oder stoppen</li></ul>
+        <div style="flex: 1 1 200px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+          <div style="display: flex; align-items: baseline; gap: 10px"><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 600; font-size: 72px; line-height: 0.9; letter-spacing: -0.05em">90</div><div style="font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 18px; line-height: 1.2">Tage bis zur<br>klaren Antwort</div></div>
+          <a href="#kontakt" style="align-self: flex-start; background: #163A42; color: #EEF1F2; padding: 14px 22px; border-radius: 999px; font-weight: 500; font-size: 15px">Pilot anfragen</a>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #56656A">Alle Preise zzgl. USt. · Mindest-Werbebudget 5.000 € pro Monat · Ad-Spend-Share auf das monatliche Netto-Mediabudget, das Sie direkt an die Plattformen zahlen · Mindestlaufzeit 6 Monate, beim ChatGPT-Ads-Pilot 3 Monate, danach monatlich kündbar</p>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" style="padding: 0 24px 96px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 400px; background: #163A42; color: #EEF1F2; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 36px">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div style="font-family: 'Red Hat Text', Arial, sans-serif; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #D4B497; font-weight: 500">Kontakt</div>
+          <h2 style="margin: 0; font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.05; letter-spacing: -0.035em">Finden wir heraus, was in Ihren Kanälen <span style="color: #D4B497">steckt.</span></h2>
+        </div>
+        <div style="display: flex; flex-direction: column">
+          <div style="display: flex; gap: 18px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #2E5A64">
+            <div style="flex: none; width: 40px; height: 40px; border-radius: 20px; background: #D4B497; color: #163A42; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 15px">01</div>
+            <div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 18px">Zugänge</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Lesezugriff auf Ihre Werbekonten für einen Kurz-Audit.</div></div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #2E5A64">
+            <div style="flex: none; width: 40px; height: 40px; border-radius: 20px; box-shadow: inset 0 0 0 1.5px #D4B497; color: #D4B497; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 15px">02</div>
+            <div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 18px">Angebot</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Befund und konkretes Angebot innerhalb von [5] Werktagen.</div></div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #2E5A64; border-bottom: 1px solid #2E5A64">
+            <div style="flex: none; width: 40px; height: 40px; border-radius: 20px; box-shadow: inset 0 0 0 1.5px #D4B497; color: #D4B497; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 15px">03</div>
+            <div style="display: flex; flex-direction: column; gap: 4px"><div style="font-weight: 600; font-size: 18px">Kick-off</div><div style="font-size: 15px; line-height: 1.5; color: #B9CDD0">Start mit Setup-Plan und den ersten Tests.</div></div>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px">
+          <img loading="lazy" src="images/julian-petersen.jpg" alt="Julian Petersen" style="width: 56px; height: 56px; border-radius: 28px; object-fit: cover; object-position: 55% 18%; flex: none">
+          <div style="display: flex; flex-direction: column; gap: 2px">
+            <div style="font-weight: 600; font-size: 16px">Julian Petersen</div>
+            <a href="mailto:info@convendo.de" style="font-size: 15px; color: #D4B497">info@convendo.de</a>
+          </div>
+        </div>
+      </div>
+      <form id="anfrage" action="mailto:info@convendo.de" method="post" enctype="text/plain" style="flex: 1 1 420px; background: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
+        <div style="display: flex; flex-wrap: wrap; gap: 16px">
+          <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Name<input type="text" name="name" placeholder="Ihr Name" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border: 1px solid #CBD5D8; border-radius: 14px; background: #EEF1F2; color: #163A42"></label>
+          <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Unternehmen<input type="text" name="firma" placeholder="Firma oder Shop" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border: 1px solid #CBD5D8; border-radius: 14px; background: #EEF1F2; color: #163A42"></label>
+        </div>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">E-Mail<input type="email" name="email" required placeholder="name@firma.de" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border: 1px solid #CBD5D8; border-radius: 14px; background: #EEF1F2; color: #163A42"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Monatliches Werbebudget<select name="budget" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border: 1px solid #CBD5D8; border-radius: 14px; background: #EEF1F2; color: #163A42"><option>bis 30.000 €</option><option>30.000–100.000 €</option><option>über 100.000 €</option><option>Noch offen</option></select></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Worum geht es?<textarea rows="4" name="nachricht" placeholder="Kurz Ihr Ziel oder Ihre Frage" style="font: inherit; font-weight: 400; font-size: 16px; padding: 14px 16px; border: 1px solid #CBD5D8; border-radius: 14px; background: #EEF1F2; color: #163A42; resize: vertical"></textarea></label>
+        <button type="submit" style="align-self: flex-start; font: inherit; font-weight: 500; font-size: 16px; background: #163A42; color: #EEF1F2; border: none; padding: 16px 26px; border-radius: 999px; cursor: pointer">Erstgespräch anfragen</button>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #56656A">Öffnet Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an info@convendo.de. Hinweise zum Datenschutz finden Sie in der <a href="#datenschutz" data-open="datenschutz" style="text-decoration: underline">Datenschutzerklärung</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="padding: 40px 24px; border-top: 1px solid #CBD5D8">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; font-size: 14px; color: #56656A">
+      <div style="display: flex; align-items: center; gap: 10px; color: #163A42">
+        <svg viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><path d="M71.21 28.79 A30 30 0 1 0 71.21 71.21" fill="none" stroke="#163A42" stroke-width="16" stroke-linecap="round"></path><circle cx="50" cy="50" r="10" fill="#A27B5C"></circle></svg>
+        <span style="font-family: 'Red Hat Display', Arial, sans-serif; font-weight: 500; font-size: 18px; letter-spacing: -0.05em">convendo</span>
+      </div>
+      <div>Paid Social &amp; ChatGPT Ads</div>
+      <div style="display: flex; gap: 20px"><a href="#impressum" data-open="impressum">Impressum</a><a href="#datenschutz" data-open="datenschutz">Datenschutz</a></div>
+    </div>
+  </footer>
+</div>
+
+  <!-- Impressum -->
+  <dialog id="impressum" class="legal" aria-labelledby="impressum-titel">
+    <div class="legal-head">
+      <h2 id="impressum-titel">Impressum</h2>
+      <button type="button" class="legal-close" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="legal-body">
+      <h3>Angaben gemäß § 5 DDG</h3>
+      <p>Julian Petersen<br>Convendo<br>Vogelbeerenweg 58<br>24943 Flensburg<br>Deutschland</p>
+
+      <h3>Kontakt</h3>
+      <p>E-Mail: <a href="mailto:info@convendo.de">info@convendo.de</a><br>Web: convendo.de</p>
+
+      <h3>Umsatzsteuer</h3>
+      <p>Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).</p>
+
+      <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+      <p>Julian Petersen<br>Vogelbeerenweg 58<br>24943 Flensburg</p>
+
+      <h3>Verbraucherstreitbeilegung</h3>
+      <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+      <h3>Haftung für Inhalte</h3>
+      <p>Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Wir sind jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Sobald uns eine konkrete Rechtsverletzung bekannt wird, entfernen wir die betreffenden Inhalte umgehend.</p>
+
+      <h3>Haftung für Links</h3>
+      <p>Diese Website kann Links zu externen Websites Dritter enthalten, auf deren Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Bei Bekanntwerden von Rechtsverletzungen entfernen wir derartige Links umgehend.</p>
+
+      <h3>Urheberrecht</h3>
+      <p>Die durch den Seitenbetreiber erstellten Inhalte und Werke auf dieser Website unterliegen dem deutschen Urheberrecht. Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung des Erstellers. Die gezeigten Anzeigenbeispiele sind Illustrationen; die genannten Marken sind fiktiv.</p>
+    </div>
+  </dialog>
+
+  <!-- Datenschutz -->
+  <dialog id="datenschutz" class="legal" aria-labelledby="datenschutz-titel">
+    <div class="legal-head">
+      <h2 id="datenschutz-titel">Datenschutzerklärung</h2>
+      <button type="button" class="legal-close" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="legal-body">
+      <h3>1. Verantwortlicher</h3>
+      <p>Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+      <p>Julian Petersen, Convendo<br>Vogelbeerenweg 58<br>24943 Flensburg<br>E-Mail: <a href="mailto:info@convendo.de">info@convendo.de</a></p>
+
+      <h3>2. Das Wichtigste in Kürze</h3>
+      <p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Tools und bindet keine Inhalte von Drittanbietern ein. Schriften und Bilder werden direkt von unserem Webserver geladen. Personenbezogene Daten verarbeiten wir nur, soweit dies für den Betrieb der Website technisch nötig ist oder wenn Sie uns von sich aus kontaktieren.</p>
+
+      <h3>3. Hosting über GitHub Pages</h3>
+      <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website verarbeitet GitHub technisch notwendige Daten in sogenannten Server-Logfiles, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs, die aufgerufene Seite, den Browsertyp und das Betriebssystem. Dies ist erforderlich, um die Website auszuliefern und die Sicherheit des Angebots zu gewährleisten.</p>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in einer zuverlässigen, sicheren und schnellen Bereitstellung der Website. Dabei können Daten in die USA übermittelt werden. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">docs.github.com</a>.</p>
+
+      <h3>4. Schriftarten</h3>
+      <p>Die auf dieser Website verwendeten Schriftarten (Red Hat Display, Red Hat Text) sind lokal eingebunden. Beim Aufruf der Seite wird keine Verbindung zu Servern von Google oder anderen Schriftanbietern hergestellt.</p>
+
+      <h3>5. Kontaktaufnahme</h3>
+      <p>Wenn Sie uns per E-Mail kontaktieren oder das Anfrageformular nutzen, verarbeiten wir die von Ihnen angegebenen Daten (z. B. Name, Unternehmen, E-Mail-Adresse, Werbebudget und Ihre Nachricht), um Ihre Anfrage zu bearbeiten. Das Formular speichert und versendet nichts selbst: Es öffnet Ihr E-Mail-Programm mit einer vorausgefüllten Nachricht, die Sie selbst absenden.</p>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage auf einen Vertrag oder vorvertragliche Maßnahmen abzielt, im Übrigen Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse an der Beantwortung von Anfragen). Wir löschen Ihre Daten, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen, etwa für Geschäftsbriefe (bis zu sechs Jahre) oder steuerlich relevante Unterlagen (bis zu zehn Jahre).</p>
+
+      <h3>6. Ihre Rechte</h3>
+      <p>Sie haben jederzeit das Recht auf Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO), auf Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Eine formlose E-Mail an <a href="mailto:info@convendo.de">info@convendo.de</a> genügt.</p>
+      <p><strong>Widerspruchsrecht (Art. 21 DSGVO):</strong> Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, können Sie dieser Verarbeitung aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen.</p>
+
+      <h3>7. Beschwerderecht</h3>
+      <p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel, <a href="https://www.datenschutzzentrum.de" rel="noopener" target="_blank">datenschutzzentrum.de</a>.</p>
+
+      <h3>8. Verschlüsselung</h3>
+      <p>Diese Website nutzt aus Sicherheitsgründen eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an „https://“ in der Adresszeile Ihres Browsers.</p>
+
+      <h3>9. Aktualität</h3>
+      <p>Stand: Dezember 2026. Wir passen diese Datenschutzerklärung an, sobald sich die Website oder die rechtlichen Vorgaben ändern.</p>
+    </div>
+  </dialog>
+
+<script>
+(function () {
+  function open(id) {
+    var d = document.getElementById(id);
+    if (!d) return;
+    if (typeof d.showModal === 'function') { if (!d.open) d.showModal(); }
+    else d.setAttribute('open', '');
+  }
+  function close(d) {
+    if (typeof d.close === 'function') d.close(); else d.removeAttribute('open');
+  }
+  document.addEventListener('click', function (e) {
+    var o = e.target.closest('[data-open]');
+    if (o) { e.preventDefault(); open(o.getAttribute('data-open')); return; }
+    var c = e.target.closest('[data-close]');
+    if (c) { close(c.closest('dialog')); return; }
+  });
+  // Klick auf den abgedunkelten Hintergrund schließt das Popup
+  document.querySelectorAll('dialog.legal').forEach(function (d) {
+    d.addEventListener('click', function (e) {
+      if (e.target !== d) return;
+      var r = d.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close(d);
+    });
+    d.addEventListener('close', function () {
+      if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search);
+    });
+  });
+  // Direktlinks wie convendo.de/#impressum öffnen das Popup
+  function fromHash() {
+    var id = location.hash.slice(1);
+    if (id === 'impressum' || id === 'datenschutz') open(id);
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
+  // Anfrageformular: öffnet das E-Mail-Programm mit vorbereiteter Nachricht
+  var f = document.getElementById('anfrage');
+  if (f) f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.reportValidity()) return;
+    var v = function (n) { return (f.elements[n] && f.elements[n].value || '').trim(); };
+    var subject = 'Anfrage Erstgespräch' + (v('firma') ? ' – ' + v('firma') : '');
+    var text = 'Name: ' + v('name') + '\nUnternehmen: ' + v('firma') + '\nE-Mail: ' + v('email') +
+               '\nMonatliches Werbebudget: ' + v('budget') + '\n\n' + v('nachricht');
+    location.href = 'mailto:info@convendo.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+  });
+})();
+</script>
+</body>
+</html>
